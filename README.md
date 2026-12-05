@@ -1,8 +1,14 @@
-<div align="center">
+# Shafeeq S
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=28&duration=3000&pause=1000&color=00FF41&center=true&vCenter=true&width=600&lines=Hi+%F0%9F%91%8B+I'm+Shafeeq+S;Aspiring+Cybersecurity+Analyst;Builder+%7C+Learner+%7C+Defender" alt="Typing SVG" />
+I’m a B.Tech student at Panimalar Engineering College in Chennai. I investigate alerts in the LetsDefend security operations lab, document what the logs show, and build tools for defenders. I’m open to cybersecurity internships.
 
-</div>
+[Portfolio](https://shafeeq-cybersec.github.io/) · [Investigation journal](https://shafeeq-cybersecblogs.vercel.app/) · [LinkedIn](https://www.linkedin.com/in/shafeeq-cybersec/)
+
+## Selected work
+
+- **Investigating the XZ backdoor.** I found a compromised library on a Linux lab host and checked the running SSH service. It had loaded the legitimate library. The report shows how I reached that conclusion. [Read the investigation](https://shafeeq-cybersecblogs.vercel.app/articles/cve-2024-3094-investigating-the-xz-supply-chain-backdoor)
+- **CyberTwin.** This project maps relationships between assets so a defender can trace which connected systems a compromise could affect. [Explore CyberTwin](https://github.com/Shafeeq-Cybersec/CyberTwin)
+- **ThreatLens.** Load sample security logs and follow the events through an incident timeline with MITRE ATT&CK mappings. [Try the dashboard](https://shafeeq-cybersec.github.io/threatlens/)
 
 ---
 
