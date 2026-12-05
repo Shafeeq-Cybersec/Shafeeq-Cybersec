@@ -1,111 +1,87 @@
-# Shafeeq S
+<picture>
+  <source media="(prefers-reduced-motion: reduce)" srcset="assets/optical-trace.jpg">
+  <img src="assets/optical-trace.webp" width="1440" alt="Shafeeq S — Cyber Defense &amp; Forensics">
+</picture>
 
-I’m a B.Tech student at Panimalar Engineering College in Chennai. I investigate alerts in the LetsDefend security operations lab, document what the logs show, and build tools for defenders. I’m open to cybersecurity internships.
+<p align="center"><img src="assets/field-intro.svg" width="700" alt="I investigate SOC alerts, trace endpoint activity, and build tools for defenders."></p>
 
-[Portfolio](https://shafeeq-cybersec.github.io/) · [Investigation journal](https://shafeeq-cybersecblogs.vercel.app/) · [LinkedIn](https://www.linkedin.com/in/shafeeq-cybersec/)
+<p align="center"><strong>Shafeeq S</strong> · B.Tech, Computer Science and Business Systems<br>Panimalar Engineering College, Chennai · Open to cybersecurity internships</p>
+
+<p align="center">
+  <a href="https://shafeeq-cybersec.github.io/"><img src="assets/contact-portfolio.svg" alt="View Shafeeq’s portfolio"></a>
+  <a href="https://shafeeq-cybersecblogs.vercel.app/"><img src="assets/contact-journal.svg" alt="Read Shafeeq’s investigation journal"></a><br>
+  <a href="https://www.linkedin.com/in/shafeeq-cybersec/"><img src="assets/contact-linkedin.svg" alt="Connect with Shafeeq S on LinkedIn"></a>
+  <a href="mailto:shafeeq.connect@gmail.com"><img src="assets/contact-email.svg" alt="Email Shafeeq"></a>
+</p>
+
+## Highlights
+
+<table>
+  <tr>
+    <td width="50%" valign="top"><strong>Top 2 of 40 interns at TANSAM</strong><br>I built a phishing email detector during my blue and purple team internship and earned the Certificate of Excellence. <a href="https://shafeeq-cybersec.github.io/certificates/tansam-certificate-of-excellance-page-0001-1784352694464.jpg">View certificate ↗</a></td>
+    <td width="50%" valign="top"><strong>12+ SOC lab investigations</strong><br>My LetsDefend case notes cover ransomware alerts, suspicious Linux libraries, and phishing emails that hide a link inside a QR code. <a href="https://shafeeq-cybersecblogs.vercel.app/">Read the journal ↗</a></td>
+  </tr>
+  <tr>
+    <td valign="top"><strong>RUSH HOUR 24 national hackathon</strong><br>I contributed to MCP Guardian, a team project that checks tool calls made by AI agents. <a href="https://github.com/Shafeeq-Cybersec/MCP-Guardian">Explore the project ↗</a></td>
+    <td valign="top"><strong>Top 6% globally</strong><br>Holmes CTF</td>
+  </tr>
+</table>
 
 ## Selected work
 
-- **Investigating the XZ backdoor.** I found a compromised library on a Linux lab host and checked the running SSH service. It had loaded the legitimate library. The report shows how I reached that conclusion. [Read the investigation](https://shafeeq-cybersecblogs.vercel.app/articles/cve-2024-3094-investigating-the-xz-supply-chain-backdoor)
-- **CyberTwin.** This project maps relationships between assets so a defender can trace which connected systems a compromise could affect. [Explore CyberTwin](https://github.com/Shafeeq-Cybersec/CyberTwin)
-- **ThreatLens.** Load sample security logs and follow the events through an incident timeline with MITRE ATT&CK mappings. [Try the dashboard](https://shafeeq-cybersec.github.io/threatlens/)
+**Which XZ library did SSH actually load?** I found a compromised library on a Linux lab host. Tracing the running SSH service showed that it had loaded the legitimate copy. [Read the investigation ↗](https://shafeeq-cybersecblogs.vercel.app/articles/cve-2024-3094-investigating-the-xz-supply-chain-backdoor)
 
----
+| Project | What you can explore |
+| --- | --- |
+| **[CyberTwin](https://github.com/Shafeeq-Cybersec/CyberTwin)** | Follow connections between services, identities, and hosts in a Neo4j graph to see which systems a compromised asset could expose. |
+| **[ThreatLens](https://shafeeq-cybersec.github.io/threatlens/)** | Load sample security logs, inspect the incident timeline, and export the mapped techniques as a MITRE ATT&CK Navigator layer. |
+| **[MCP Guardian](https://github.com/Shafeeq-Cybersec/MCP-Guardian)** | Inspect how the team’s firewall applies role-based permissions to agent tool calls and checks responses for sensitive data. |
+| **[Threat Intel Platform](https://github.com/Shafeeq-Cybersec/threat-intel-platform)** | Compare URL reputation, file hashes, email indicators, and SOC events in a single Flask dashboard. |
 
-## 🛠️ Skills
+<details>
+<summary><strong>More security projects</strong></summary>
 
-**Languages**
+- **AI KAVACH** uses machine learning to classify network intrusions and displays alerts for review.
+- **Password Strength Checker** rates password strength and suggests improvements. [View repository](https://github.com/Shafeeq-Cybersec/password-security-analyzer)
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![C](https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white)
-![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
+</details>
 
-**Cybersecurity**
+## From the investigation journal
 
-![Kali Linux](https://img.shields.io/badge/Kali_Linux-557C94?style=for-the-badge&logo=kalilinux&logoColor=white)
-![OSINT](https://img.shields.io/badge/OSINT-FF6347?style=for-the-badge&logoColor=white)
-![Steganography](https://img.shields.io/badge/Steganography-6A0DAD?style=for-the-badge&logoColor=white)
-![Phishing Detection](https://img.shields.io/badge/Phishing_Detection-E74C3C?style=for-the-badge&logoColor=white)
-![Security Monitoring](https://img.shields.io/badge/Security_Monitoring-2ECC71?style=for-the-badge&logoColor=white)
-![IoT Security](https://img.shields.io/badge/IoT_Security-F39C12?style=for-the-badge&logoColor=white)
-![Network Security](https://img.shields.io/badge/Network_Security-1ABC9C?style=for-the-badge&logoColor=white)
+- **Karma ransomware alert.** I matched a Defender quarantine event to the executable named in the alert and checked the assessment logs for blocked connections. [Read the case ↗](https://shafeeq-cybersecblogs.vercel.app/articles/soc159-karma-ransomware-attack-investigation)
+- **QR phishing disguised as an MFA update.** I decoded the QR code in a supposed Microsoft enrollment email and traced its destination to a fake sign-in page. [Read the case ↗](https://shafeeq-cybersecblogs.vercel.app/articles/soc251-quishing-qr-code-phishing-fake-microsoft-mfa)
 
-**Frameworks & Standards**
+## Experience
 
-![NIST RMF](https://img.shields.io/badge/NIST_RMF-2C3E50?style=for-the-badge&logoColor=white)
-![NIST CSF](https://img.shields.io/badge/NIST_CSF-2C3E50?style=for-the-badge&logoColor=white)
-![ISO 27005](https://img.shields.io/badge/ISO_27005-2C3E50?style=for-the-badge&logoColor=white)
+| Internship | Work |
+| --- | --- |
+| **EWB Courses** · Oct 2026 | Threat modeling and endpoint security assessments. |
+| **ServiceNow University × SmartBridge** · Jun–Jul 2026 | Completed training in platform administration, Flow Designer, and automated testing. |
+| **CSRBOX × IBM SkillsBuild** · Dec 2025–Jan 2026 | Built and deployed applied AI models during a six-week internship. |
+| **Codec Technologies** · Jul–Sep 2025 | Practiced incident triage and vulnerability assessment. |
+| **TANSAM** · Apr–May 2025 | Combined text analysis and reputation checks in a phishing detector and mapped IoT risks to NIST CSF and ISO 27005. |
 
-**OS & Tools**
+## Technical skills
 
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
-![Windows](https://img.shields.io/badge/Windows-0078D4?style=for-the-badge&logo=windows&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+| Area | Skills and tools |
+| --- | --- |
+| Security operations | Alert triage, monitoring, incident response, phishing detection, OSINT |
+| Systems | Network security, IoT security, steganography, Linux, Kali Linux, Windows |
+| Development | Python, C, C++, Git |
+| Frameworks | MITRE ATT&CK, NIST CSF, NIST RMF, ISO 27005 |
 
----
+<details>
+<summary><strong>Certifications &amp; recognition</strong></summary>
 
-## 🚀 Projects
+- Google Cybersecurity Certificate · Google / Coursera
+- Networking Fundamentals · Cisco
+- Career Edge – Young Professional · TCS iON
+- 1st place, Cybersecurity Quiz · TANSAM internship, Government of Tamil Nadu
+- 1st place, Rhetoric Rumble Debate · RMD Engineering College
+- Certificate of Appreciation & Excellence · TANSAM
 
-### 🛡️ AI KAVACH — ML-Powered Intrusion Detection System
+</details>
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![Machine Learning](https://img.shields.io/badge/Machine_Learning-FF6F00?style=flat-square&logoColor=white)
-![IDS](https://img.shields.io/badge/Intrusion_Detection-E74C3C?style=flat-square&logoColor=white)
+## GitHub activity
 
-- Detects and classifies network intrusions using Machine Learning
-- Achieved high detection accuracy on test datasets
-- Includes a dashboard for visualizing threat alerts
-- Built with a focus on incident response workflows
-
----
-
-### 🔐 Password Strength Checker
-
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-
-- Checks length, uppercase, lowercase, numbers, and special characters
-- Displays strength level: Weak / Medium / Strong
-- Suggests improvements for stronger passwords
-
----
-
-## 🏅 Certifications
-
-| Certification | Issuer |
-|:--|:--|
-| Google Cybersecurity Certificate | Google / Coursera |
-| Networking Fundamentals | CISCO |
-| Career Edge — Young Professional | TCS iON |
-
----
-
-## 🏆 Achievements
-
-- 🥇 **1st Place** — Cybersecurity Quiz @ TANSAM Internship (Govt. of Tamil Nadu)
-- 🏆 **1st Place** — Rhetoric Rumble Debate @ RMD Engineering College
-- 📜 Certificate of Appreciation & Excellence — TANSAM
-
----
-
-## 📊 GitHub Stats
-
-<div align="center">
-
-<img height="170em" src="https://github-readme-stats.vercel.app/api?username=Shafeeq-Cybersec&show_icons=true&theme=tokyonight&hide_border=true&count_private=true"/>
-<img height="170em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Shafeeq-Cybersec&layout=compact&theme=tokyonight&hide_border=true"/>
-
-[![GitHub Streak](https://streak-stats.demolab.com?user=Shafeeq-Cybersec&theme=tokyonight&hide_border=true)](https://git.io/streak-stats)
-
-</div>
-
----
-
-<div align="center">
-
-[![Email](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:shafeeq.connect@gmail.com)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/shafeeq-cybersec/)
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Shafeeq-Cybersec)
-
-![Visitor Count](https://komarev.com/ghpvc/?username=Shafeeq-Cybersec&color=brightgreen&style=for-the-badge)
-
-</div>
+[![769 contributions across 76 active days from January 1 through December 5, 2026. Open the current GitHub contribution calendar.](assets/contributions-2026.svg)](https://github.com/Shafeeq-Cybersec#js-contribution-activity)

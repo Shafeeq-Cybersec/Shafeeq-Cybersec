@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 54" role="img" aria-labelledby="intro">
+ <title id="intro">SOC investigations, endpoint analysis, and tools for defenders</title>
+ <style>text{font:600 24px ui-monospace,monospace;fill:#ffe1af}.line0{animation:show 12s 0s step-end infinite;opacity:0}.reveal0{animation:type 4s steps(36,end) infinite}.line1{animation:show 12s 4s step-end infinite;opacity:0}.reveal1{animation:type 4s steps(33,end) infinite}.line2{animation:show 12s 8s step-end infinite;opacity:0}.reveal2{animation:type 4s steps(28,end) infinite}
+ @keyframes show{0%,33.32%{opacity:1}33.33%,100%{opacity:0}}
+ @keyframes type{0%{width:0}65%,100%{width:650px}}
+ @media(prefers-reduced-motion:reduce){.line0,.line1,.line2,.reveal0,.reveal1,.reveal2{animation:none}.line0{opacity:1}}</style>
+ <rect width="700" height="54" rx="8" fill="#171816"/><path d="m14 23 5 5-5 5" fill="none" stroke="#f9a75b" stroke-width="2"/>
+ <g class="line0"><svg x="32" y="0" width="650" height="54" overflow="hidden" class="reveal0"><text x="0" y="36">I investigate alerts in the SOC lab.</text></svg></g><g class="line1"><svg x="32" y="0" width="650" height="54" overflow="hidden" class="reveal1"><text x="0" y="36">I trace what ran on the endpoint.</text></svg></g><g class="line2"><svg x="32" y="0" width="650" height="54" overflow="hidden" class="reveal2"><text x="0" y="36">I build tools for defenders.</text></svg></g></svg>
