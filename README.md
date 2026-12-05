@@ -1,6 +1,6 @@
 <picture>
   <source media="(prefers-reduced-motion: reduce)" srcset="assets/optical-trace.jpg">
-  <img src="assets/optical-trace.webp" width="1440" alt="Shafeeq S — Threat Detection &amp; Applied AI">
+  <img src="assets/optical-trace.webp" width="1440" alt="Shafeeq S — Cyber Defense &amp; Forensics">
 </picture>
 
 <p align="center"><img src="assets/field-intro.svg" width="700" alt="I investigate SOC alerts, trace endpoint activity, and build tools for defenders."></p>
