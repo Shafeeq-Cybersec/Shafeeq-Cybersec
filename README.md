@@ -23,7 +23,7 @@
   </tr>
   <tr>
     <td valign="top"><strong>RUSH HOUR 24 national hackathon</strong><br>I contributed to MCP Guardian, a team project that checks tool calls made by AI agents. <a href="https://github.com/Shafeeq-Cybersec/MCP-Guardian">Explore the project ↗</a></td>
-    <td valign="top"><strong>Conference and debate</strong><br>I presented at PECTEAM 2K25 and won first place in Rhetoric Rumble at R.M.D. Engineering College. <a href="https://shafeeq-cybersec.github.io/certificates/rhetoric-rumble-debate.jpeg">View debate award ↗</a></td>
+    <td valign="top"><strong>Top 6% globally</strong><br>Holmes CTF</td>
   </tr>
 </table>
 
