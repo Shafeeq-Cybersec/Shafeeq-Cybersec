@@ -1,6 +1,6 @@
 <picture>
   <source media="(prefers-reduced-motion: reduce)" srcset="assets/shafeeq-banner.png">
-  <img src="assets/shafeeq-banner.gif" width="1000" alt="Shafeeq S — Security operations and applied AI">
+  <img src="assets/shafeeq-banner.gif" width="1120" alt="Shafeeq S — Security operations and applied AI">
 </picture>
 
 I’m a B.Tech student at Panimalar Engineering College in Chennai. I investigate alerts in the LetsDefend SOC lab, write up what the evidence shows, and build tools that help defenders make sense of security events.
@@ -11,21 +11,15 @@ I’m a B.Tech student at Panimalar Engineering College in Chennai. I investigat
 
 ## Selected work
 
-### [Investigating the XZ backdoor ↗](https://shafeeq-cybersecblogs.vercel.app/articles/cve-2024-3094-investigating-the-xz-supply-chain-backdoor)
-
-`Incident investigation` · `Linux` · `CVE-2024-3094`
+[![The XZ Backdoor — Read the CVE-2024-3094 investigation](assets/xz-investigation.png)](https://shafeeq-cybersecblogs.vercel.app/articles/cve-2024-3094-investigating-the-xz-supply-chain-backdoor)
 
 I found a compromised XZ library on a lab host and traced which library the running SSH service had loaded. The report walks through the evidence that it loaded the legitimate library.
 
-### [CyberTwin ↗](https://github.com/Shafeeq-Cybersec/CyberTwin)
-
-`Asset mapping` · `Blast radius analysis`
+[![CyberTwin — Explore the asset mapping repository](assets/cybertwin.png)](https://github.com/Shafeeq-Cybersec/CyberTwin)
 
 An asset relationship graph that helps defenders see which connected systems a compromise could affect.
 
-### [ThreatLens ↗](https://shafeeq-cybersec.github.io/threatlens/)
-
-`Security logs` · `MITRE ATT&CK`
+[![ThreatLens — Open the SOC dashboard](assets/threatlens.png)](https://shafeeq-cybersec.github.io/threatlens/)
 
 A browser-based SOC lab. Load sample security logs, reconstruct the incident timeline, and see how events map to ATT&CK techniques.
 
