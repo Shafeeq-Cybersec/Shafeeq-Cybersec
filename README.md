@@ -29,12 +29,6 @@
 
 ## Selected work
 
-<p align="center">
-  <a href="https://shafeeq-cybersecblogs.vercel.app/articles/cve-2024-3094-investigating-the-xz-supply-chain-backdoor"><img src="assets/xz-evidence.jpg" width="32%" alt="Read the XZ backdoor investigation"></a>
-  <a href="https://github.com/Shafeeq-Cybersec/CyberTwin"><img src="assets/cybertwin-model.jpg" width="32%" alt="Explore CyberTwin’s asset graph"></a>
-  <a href="https://shafeeq-cybersec.github.io/threatlens/"><img src="assets/threatlens-sequence.jpg" width="32%" alt="Open the ThreatLens incident timeline"></a>
-</p>
-
 **Which XZ library did SSH actually load?** I found a compromised library on a Linux lab host. Tracing the running SSH service showed that it had loaded the legitimate copy. [Read the investigation ↗](https://shafeeq-cybersecblogs.vercel.app/articles/cve-2024-3094-investigating-the-xz-supply-chain-backdoor)
 
 | Project | What you can explore |
