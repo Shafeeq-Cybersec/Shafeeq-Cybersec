@@ -7,7 +7,12 @@
 
 <p align="center"><strong>Shafeeq S</strong> · B.Tech, Computer Science and Business Systems<br>Panimalar Engineering College, Chennai · Open to cybersecurity internships</p>
 
-<p align="center"><a href="https://shafeeq-cybersec.github.io/"><strong>Portfolio ↗</strong></a> &nbsp;·&nbsp; <a href="https://shafeeq-cybersecblogs.vercel.app/"><strong>Investigation journal ↗</strong></a> &nbsp;·&nbsp; <a href="https://www.linkedin.com/in/shafeeq-cybersec/">LinkedIn</a> &nbsp;·&nbsp; <a href="mailto:shafeeq.connect@gmail.com">Email</a></p>
+<p align="center">
+  <a href="https://shafeeq-cybersec.github.io/"><img src="assets/contact-portfolio.svg" alt="View Shafeeq’s portfolio"></a>
+  <a href="https://shafeeq-cybersecblogs.vercel.app/"><img src="assets/contact-journal.svg" alt="Read Shafeeq’s investigation journal"></a><br>
+  <a href="https://www.linkedin.com/in/shafeeq-cybersec/"><img src="assets/contact-linkedin.svg" alt="Connect with Shafeeq S on LinkedIn"></a>
+  <a href="mailto:shafeeq.connect@gmail.com"><img src="assets/contact-email.svg" alt="Email Shafeeq"></a>
+</p>
 
 ## Highlights
 
